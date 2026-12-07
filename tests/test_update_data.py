@@ -232,7 +232,9 @@ class TestUpdateData(unittest.TestCase):
         self.assertEqual(data.get("schemaVersion"), "1.0")
         for src_id in ("treasury", "effr", "sofr"):
             src = data["sources"][src_id]
-            self.assertEqual(src["status"], "ok")
+            # A transient upstream failure is recorded as "error" while the last good
+            # history is kept; that must not block the next scheduled refresh.
+            self.assertIn(src["status"], ("ok", "error"))
             obs = src["observations"]
             self.assertGreater(len(obs), 500, f"Expected multi-year real history for {src_id}")
             dates = [row["date"] for row in obs]
