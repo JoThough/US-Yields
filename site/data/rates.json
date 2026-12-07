@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-19T22:39:56Z",
-  "lastCheckedAt": "2026-11-19T22:39:56Z",
+  "updatedAt": "2026-12-07T13:44:54Z",
+  "lastCheckedAt": "2026-12-07T13:44:54Z",
   "historyYears": [
     2024,
     2025,
@@ -17,14 +17,15 @@
       "sourcePageUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "fetchedUrls": [
         "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
       ],
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-11-19T22:39:56Z",
-      "lastSuccessAt": "2026-11-19T22:39:56Z",
-      "latestObservationDate": "2026-11-19",
-      "observationCount": 721,
+      "lastCheckedAt": "2026-12-07T13:44:54Z",
+      "lastSuccessAt": "2026-12-07T13:44:54Z",
+      "latestObservationDate": "2026-12-03",
+      "observationCount": 730,
       "maturities": [
         {
           "key": "1M",
@@ -13838,6 +13839,177 @@
             "20Y": 5.43,
             "30Y": 5.4
           }
+        },
+        {
+          "date": "2026-11-20",
+          "yields": {
+            "1M": 4.19,
+            "6W": 4.26,
+            "2M": 4.28,
+            "3M": 4.32,
+            "4M": 4.32,
+            "6M": 4.38,
+            "1Y": 4.51,
+            "2Y": 4.63,
+            "3Y": 4.65,
+            "5Y": 4.71,
+            "7Y": 4.8,
+            "10Y": 4.92,
+            "20Y": 5.34,
+            "30Y": 5.31
+          }
+        },
+        {
+          "date": "2026-11-23",
+          "yields": {
+            "1M": 4.2,
+            "6W": 4.27,
+            "2M": 4.3,
+            "3M": 4.37,
+            "4M": 4.36,
+            "6M": 4.45,
+            "1Y": 4.57,
+            "2Y": 4.63,
+            "3Y": 4.69,
+            "5Y": 4.74,
+            "7Y": 4.81,
+            "10Y": 4.92,
+            "20Y": 5.33,
+            "30Y": 5.29
+          }
+        },
+        {
+          "date": "2026-11-24",
+          "yields": {
+            "1M": 4.21,
+            "6W": 4.27,
+            "2M": 4.28,
+            "3M": 4.36,
+            "4M": 4.36,
+            "6M": 4.46,
+            "1Y": 4.59,
+            "2Y": 4.63,
+            "3Y": 4.67,
+            "5Y": 4.69,
+            "7Y": 4.79,
+            "10Y": 4.91,
+            "20Y": 5.33,
+            "30Y": 5.3
+          }
+        },
+        {
+          "date": "2026-11-25",
+          "yields": {
+            "1M": 4.27,
+            "6W": 4.27,
+            "2M": 4.3,
+            "3M": 4.34,
+            "4M": 4.37,
+            "6M": 4.44,
+            "1Y": 4.56,
+            "2Y": 4.61,
+            "3Y": 4.64,
+            "5Y": 4.65,
+            "7Y": 4.74,
+            "10Y": 4.85,
+            "20Y": 5.28,
+            "30Y": 5.24
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "yields": {
+            "1M": 4.27,
+            "6W": 4.28,
+            "2M": 4.3,
+            "3M": 4.35,
+            "4M": 4.38,
+            "6M": 4.46,
+            "1Y": 4.61,
+            "2Y": 4.69,
+            "3Y": 4.72,
+            "5Y": 4.74,
+            "7Y": 4.82,
+            "10Y": 4.94,
+            "20Y": 5.36,
+            "30Y": 5.33
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "yields": {
+            "1M": 4.28,
+            "6W": 4.29,
+            "2M": 4.31,
+            "3M": 4.32,
+            "4M": 4.4,
+            "6M": 4.5,
+            "1Y": 4.64,
+            "2Y": 4.74,
+            "3Y": 4.74,
+            "5Y": 4.76,
+            "7Y": 4.83,
+            "10Y": 4.93,
+            "20Y": 5.35,
+            "30Y": 5.31
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "yields": {
+            "1M": 4.3,
+            "6W": 4.32,
+            "2M": 4.3,
+            "3M": 4.32,
+            "4M": 4.41,
+            "6M": 4.52,
+            "1Y": 4.69,
+            "2Y": 4.84,
+            "3Y": 4.85,
+            "5Y": 4.89,
+            "7Y": 4.96,
+            "10Y": 5.06,
+            "20Y": 5.46,
+            "30Y": 5.41
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "yields": {
+            "1M": 4.29,
+            "6W": 4.31,
+            "2M": 4.3,
+            "3M": 4.33,
+            "4M": 4.45,
+            "6M": 4.52,
+            "1Y": 4.72,
+            "2Y": 4.86,
+            "3Y": 4.88,
+            "5Y": 4.91,
+            "7Y": 4.98,
+            "10Y": 5.07,
+            "20Y": 5.46,
+            "30Y": 5.42
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "yields": {
+            "1M": 4.29,
+            "6W": 4.3,
+            "2M": 4.35,
+            "3M": 4.34,
+            "4M": 4.45,
+            "6M": 4.52,
+            "1Y": 4.71,
+            "2Y": 4.86,
+            "3Y": 4.89,
+            "5Y": 4.92,
+            "7Y": 4.99,
+            "10Y": 5.08,
+            "20Y": 5.47,
+            "30Y": 5.42
+          }
         }
       ]
     },
@@ -13848,13 +14020,13 @@
       "endpoint": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json",
       "documentationUrl": "https://markets.newyorkfed.org/static/docs/markets-api.html",
       "sourcePageUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
-      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-04&endDate=2026-11-18",
-      "status": "error",
-      "errorMessage": "Invalid JSON from NY Fed (EFFR): Expecting value: line 1 column 1 (char 0)",
-      "lastCheckedAt": "2026-11-19T22:39:56Z",
-      "lastSuccessAt": "2026-11-18T22:35:16Z",
-      "latestObservationDate": "2026-11-17",
-      "observationCount": 722,
+      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-23&endDate=2026-12-07",
+      "status": "ok",
+      "errorMessage": null,
+      "lastCheckedAt": "2026-12-07T13:44:54Z",
+      "lastSuccessAt": "2026-12-07T13:44:54Z",
+      "latestObservationDate": "2026-12-03",
+      "observationCount": 733,
       "observations": [
         {
           "date": "2024-01-02",
@@ -22519,6 +22691,138 @@
           "revisionIndicator": "",
           "targetRateFrom": 3.75,
           "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-18",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.94,
+          "volumeInBillions": 88.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-19",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.9,
+          "volumeInBillions": 100.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-20",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 91.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-23",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 87.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-24",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 88.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-25",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 84.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-27",
+          "rate": 3.88,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 84.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-11-30",
+          "rate": 3.89,
+          "percentile1": 3.86,
+          "percentile25": 3.88,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 93.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-12-01",
+          "rate": 3.89,
+          "percentile1": 3.85,
+          "percentile25": 3.87,
+          "percentile75": 3.89,
+          "percentile99": 3.95,
+          "volumeInBillions": 102.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-12-02",
+          "rate": 3.89,
+          "percentile1": 3.86,
+          "percentile25": 3.87,
+          "percentile75": 3.9,
+          "percentile99": 3.95,
+          "volumeInBillions": 98.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 3.89,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.9,
+          "percentile99": 3.94,
+          "volumeInBillions": 96.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
         }
       ]
     },
@@ -22529,13 +22833,13 @@
       "endpoint": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json",
       "documentationUrl": "https://markets.newyorkfed.org/static/docs/markets-api.html",
       "sourcePageUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-10-04&endDate=2026-11-18",
-      "status": "error",
-      "errorMessage": "Invalid JSON from NY Fed (SOFR): Expecting value: line 1 column 1 (char 0)",
-      "lastCheckedAt": "2026-11-19T22:39:56Z",
-      "lastSuccessAt": "2026-11-18T22:35:16Z",
-      "latestObservationDate": "2026-11-17",
-      "observationCount": 718,
+      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-10-23&endDate=2026-12-07",
+      "status": "ok",
+      "errorMessage": null,
+      "lastCheckedAt": "2026-12-07T13:44:54Z",
+      "lastSuccessAt": "2026-12-07T13:44:54Z",
+      "latestObservationDate": "2026-12-04",
+      "observationCount": 730,
       "observations": [
         {
           "date": "2024-01-02",
@@ -29715,6 +30019,126 @@
           "percentile75": 3.97,
           "percentile99": 3.99,
           "volumeInBillions": 3173.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-18",
+          "rate": 3.9,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.95,
+          "percentile99": 3.98,
+          "volumeInBillions": 3134.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-19",
+          "rate": 3.91,
+          "percentile1": 3.85,
+          "percentile25": 3.88,
+          "percentile75": 3.95,
+          "percentile99": 3.98,
+          "volumeInBillions": 3161.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-20",
+          "rate": 3.92,
+          "percentile1": 3.86,
+          "percentile25": 3.9,
+          "percentile75": 3.97,
+          "percentile99": 4.0,
+          "volumeInBillions": 3141.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-23",
+          "rate": 3.92,
+          "percentile1": 3.87,
+          "percentile25": 3.9,
+          "percentile75": 3.97,
+          "percentile99": 3.99,
+          "volumeInBillions": 3173.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-24",
+          "rate": 3.94,
+          "percentile1": 3.87,
+          "percentile25": 3.92,
+          "percentile75": 3.99,
+          "percentile99": 4.02,
+          "volumeInBillions": 3158.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-25",
+          "rate": 3.95,
+          "percentile1": 3.89,
+          "percentile25": 3.93,
+          "percentile75": 4.01,
+          "percentile99": 4.03,
+          "volumeInBillions": 3145.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-27",
+          "rate": 3.98,
+          "percentile1": 3.92,
+          "percentile25": 3.95,
+          "percentile75": 4.03,
+          "percentile99": 4.08,
+          "volumeInBillions": 3110.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-11-30",
+          "rate": 4.03,
+          "percentile1": 3.94,
+          "percentile25": 4.0,
+          "percentile75": 4.07,
+          "percentile99": 4.1,
+          "volumeInBillions": 3445.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-01",
+          "rate": 4.02,
+          "percentile1": 3.93,
+          "percentile25": 4.0,
+          "percentile75": 4.07,
+          "percentile99": 4.09,
+          "volumeInBillions": 3332.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-02",
+          "rate": 3.99,
+          "percentile1": 3.91,
+          "percentile25": 3.98,
+          "percentile75": 4.05,
+          "percentile99": 4.07,
+          "volumeInBillions": 3310.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 3.93,
+          "percentile1": 3.86,
+          "percentile25": 3.91,
+          "percentile75": 3.99,
+          "percentile99": 4.02,
+          "volumeInBillions": 3298.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-04",
+          "rate": 3.91,
+          "percentile1": 3.87,
+          "percentile25": 3.88,
+          "percentile75": 3.95,
+          "percentile99": 3.98,
+          "volumeInBillions": 3243.0,
           "revisionIndicator": ""
         }
       ]
