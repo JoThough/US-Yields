@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-10T05:42:35Z",
-  "lastCheckedAt": "2026-12-10T05:42:35Z",
+  "updatedAt": "2026-12-11T07:36:47Z",
+  "lastCheckedAt": "2026-12-11T07:36:47Z",
   "historyYears": [
     2024,
     2025,
@@ -22,10 +22,10 @@
       ],
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-10T05:42:35Z",
-      "lastSuccessAt": "2026-12-10T05:42:35Z",
-      "latestObservationDate": "2026-12-09",
-      "observationCount": 734,
+      "lastCheckedAt": "2026-12-11T07:36:47Z",
+      "lastSuccessAt": "2026-12-11T07:36:47Z",
+      "latestObservationDate": "2026-12-10",
+      "observationCount": 735,
       "maturities": [
         {
           "key": "1M",
@@ -14086,6 +14086,25 @@
             "20Y": 5.35,
             "30Y": 5.31
           }
+        },
+        {
+          "date": "2026-12-10",
+          "yields": {
+            "1M": 4.29,
+            "6W": 4.32,
+            "2M": 4.38,
+            "3M": 4.36,
+            "4M": 4.47,
+            "6M": 4.54,
+            "1Y": 4.7,
+            "2Y": 4.78,
+            "3Y": 4.75,
+            "5Y": 4.78,
+            "7Y": 4.84,
+            "10Y": 4.93,
+            "20Y": 5.35,
+            "30Y": 5.3
+          }
         }
       ]
     },
@@ -14096,13 +14115,13 @@
       "endpoint": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json",
       "documentationUrl": "https://markets.newyorkfed.org/static/docs/markets-api.html",
       "sourcePageUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
-      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-26&endDate=2026-12-10",
+      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-27&endDate=2026-12-11",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-10T05:42:35Z",
-      "lastSuccessAt": "2026-12-10T05:42:35Z",
-      "latestObservationDate": "2026-12-08",
-      "observationCount": 736,
+      "lastCheckedAt": "2026-12-11T07:36:47Z",
+      "lastSuccessAt": "2026-12-11T07:36:47Z",
+      "latestObservationDate": "2026-12-09",
+      "observationCount": 737,
       "observations": [
         {
           "date": "2024-01-02",
@@ -22935,6 +22954,18 @@
           "revisionIndicator": "",
           "targetRateFrom": 3.75,
           "targetRateTo": 4.0
+        },
+        {
+          "date": "2026-12-09",
+          "rate": 3.89,
+          "percentile1": 3.86,
+          "percentile25": 3.88,
+          "percentile75": 3.9,
+          "percentile99": 3.93,
+          "volumeInBillions": 100.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 3.75,
+          "targetRateTo": 4.0
         }
       ]
     },
@@ -22945,13 +22976,13 @@
       "endpoint": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json",
       "documentationUrl": "https://markets.newyorkfed.org/static/docs/markets-api.html",
       "sourcePageUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-10-26&endDate=2026-12-10",
+      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-10-27&endDate=2026-12-11",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-10T05:42:35Z",
-      "lastSuccessAt": "2026-12-10T05:42:35Z",
-      "latestObservationDate": "2026-12-08",
-      "observationCount": 732,
+      "lastCheckedAt": "2026-12-11T07:36:47Z",
+      "lastSuccessAt": "2026-12-11T07:36:47Z",
+      "latestObservationDate": "2026-12-09",
+      "observationCount": 733,
       "observations": [
         {
           "date": "2024-01-02",
@@ -30271,6 +30302,16 @@
           "percentile75": 3.96,
           "percentile99": 3.99,
           "volumeInBillions": 3221.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-09",
+          "rate": 3.91,
+          "percentile1": 3.85,
+          "percentile25": 3.89,
+          "percentile75": 3.96,
+          "percentile99": 3.99,
+          "volumeInBillions": 3255.0,
           "revisionIndicator": ""
         }
       ]
