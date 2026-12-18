@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "updatedAt": "2026-12-17T19:44:34Z",
+  "updatedAt": "2026-12-18T02:17:55Z",
   "fredKeyConfigured": true,
   "sources": {
     "treasuryNominal": {
@@ -10,8 +10,8 @@
       "docsUrl": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-17T19:44:34Z",
-      "latestObservationDate": "2026-12-16"
+      "lastSuccessAt": "2026-12-18T02:17:55Z",
+      "latestObservationDate": "2026-12-17"
     },
     "treasuryReal": {
       "name": "U.S. Treasury — Daily Par Real Yield Curve Rates (TIPS, 2003–present)",
@@ -20,8 +20,8 @@
       "docsUrl": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-17T19:44:34Z",
-      "latestObservationDate": "2026-12-16"
+      "lastSuccessAt": "2026-12-18T02:17:55Z",
+      "latestObservationDate": "2026-12-17"
     },
     "fred": {
       "name": "FRED / ALFRED, Federal Reserve Bank of St. Louis",
@@ -30,7 +30,7 @@
       "docsUrl": "https://fred.stlouisfed.org/docs/api/fred/",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-17T19:44:34Z",
+      "lastSuccessAt": "2026-12-18T02:17:55Z",
       "latestObservationDate": "2026-12-17",
       "requests": 30
     },
@@ -41,8 +41,8 @@
       "docsUrl": "https://fiscaldata.treasury.gov/api-documentation/",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-17T19:44:34Z",
-      "latestObservationDate": "2026-12-15"
+      "lastSuccessAt": "2026-12-18T02:17:55Z",
+      "latestObservationDate": "2026-12-16"
     },
     "fedCalendar": {
       "name": "Federal Reserve — FOMC meeting calendar",
@@ -51,13 +51,13 @@
       "docsUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-17T19:44:34Z",
+      "lastSuccessAt": "2026-12-18T02:17:55Z",
       "latestObservationDate": "2027-11-17"
     }
   },
   "curve": {
     "firstDate": "1934-01-01",
-    "lastDate": "2026-12-16",
+    "lastDate": "2026-12-17",
     "years": {
       "1934": {
         "first": "1934-01-01",
@@ -613,8 +613,8 @@
       },
       "2026": {
         "first": "2026-01-02",
-        "last": "2026-12-16",
-        "count": 240,
+        "last": "2026-12-17",
+        "count": 241,
         "source": "treasury"
       }
     },
@@ -689,8 +689,8 @@
       "source": "FRED DFF",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFF",
       "first": "1954-07-01",
-      "last": "2026-12-15",
-      "count": 18904
+      "last": "2026-12-16",
+      "count": 18905
     },
     "FED_TARGET": {
       "label": "Fed funds target rate (to 2008)",
@@ -869,8 +869,8 @@
       "source": "U.S. Treasury (real yield curve)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
       "first": "2003-01-02",
-      "last": "2026-12-16",
-      "count": 5993
+      "last": "2026-12-17",
+      "count": 5994
     },
     "TIPS20Y": {
       "label": "20Y TIPS real yield",
@@ -881,8 +881,8 @@
       "source": "U.S. Treasury (real yield curve)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
       "first": "2004-07-27",
-      "last": "2026-12-16",
-      "count": 5602
+      "last": "2026-12-17",
+      "count": 5603
     },
     "TIPS30Y": {
       "label": "30Y TIPS real yield",
@@ -893,8 +893,8 @@
       "source": "U.S. Treasury (real yield curve)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
       "first": "2010-02-22",
-      "last": "2026-12-16",
-      "count": 4208
+      "last": "2026-12-17",
+      "count": 4209
     },
     "TIPS5Y": {
       "label": "5Y TIPS real yield",
@@ -905,8 +905,8 @@
       "source": "U.S. Treasury (real yield curve)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
       "first": "2003-01-02",
-      "last": "2026-12-16",
-      "count": 5993
+      "last": "2026-12-17",
+      "count": 5994
     },
     "TIPS7Y": {
       "label": "7Y TIPS real yield",
@@ -917,8 +917,8 @@
       "source": "U.S. Treasury (real yield curve)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
       "first": "2003-01-02",
-      "last": "2026-12-16",
-      "count": 5993
+      "last": "2026-12-17",
+      "count": 5994
     },
     "UNRATE": {
       "label": "Unemployment rate — latest revision",
@@ -953,8 +953,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1953-04-01",
-      "last": "2026-12-16",
-      "count": 18238
+      "last": "2026-12-17",
+      "count": 18239
     },
     "UST1M": {
       "label": "1-Month Treasury",
@@ -965,8 +965,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "2001-07-31",
-      "last": "2026-12-16",
-      "count": 6346
+      "last": "2026-12-17",
+      "count": 6347
     },
     "UST1Y": {
       "label": "1-Year Treasury",
@@ -977,8 +977,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1953-04-01",
-      "last": "2026-12-16",
-      "count": 18238
+      "last": "2026-12-17",
+      "count": 18239
     },
     "UST20Y": {
       "label": "20-Year Treasury",
@@ -989,8 +989,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1953-04-01",
-      "last": "2026-12-16",
-      "count": 16549
+      "last": "2026-12-17",
+      "count": 16550
     },
     "UST2M": {
       "label": "2-Month Treasury",
@@ -1001,8 +1001,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "2018-10-16",
-      "last": "2026-12-16",
-      "count": 2041
+      "last": "2026-12-17",
+      "count": 2042
     },
     "UST2Y": {
       "label": "2-Year Treasury",
@@ -1013,8 +1013,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1976-06-01",
-      "last": "2026-12-16",
-      "count": 12632
+      "last": "2026-12-17",
+      "count": 12633
     },
     "UST30Y": {
       "label": "30-Year Treasury",
@@ -1025,8 +1025,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1977-02-15",
-      "last": "2026-12-16",
-      "count": 11460
+      "last": "2026-12-17",
+      "count": 11461
     },
     "UST3M": {
       "label": "3-Month Treasury",
@@ -1037,8 +1037,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1934-01-01",
-      "last": "2026-12-16",
-      "count": 18467
+      "last": "2026-12-17",
+      "count": 18468
     },
     "UST3Y": {
       "label": "3-Year Treasury",
@@ -1049,8 +1049,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1953-04-01",
-      "last": "2026-12-16",
-      "count": 18238
+      "last": "2026-12-17",
+      "count": 18239
     },
     "UST4M": {
       "label": "4-Month Treasury",
@@ -1061,8 +1061,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "2022-10-19",
-      "last": "2026-12-16",
-      "count": 1039
+      "last": "2026-12-17",
+      "count": 1040
     },
     "UST5Y": {
       "label": "5-Year Treasury",
@@ -1073,8 +1073,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1953-04-01",
-      "last": "2026-12-16",
-      "count": 18238
+      "last": "2026-12-17",
+      "count": 18239
     },
     "UST6M": {
       "label": "6-Month Treasury",
@@ -1085,8 +1085,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1958-12-09",
-      "last": "2026-12-16",
-      "count": 16990
+      "last": "2026-12-17",
+      "count": 16991
     },
     "UST6W": {
       "label": "6-Week Treasury",
@@ -1097,8 +1097,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "2025-02-18",
-      "last": "2026-12-16",
-      "count": 458
+      "last": "2026-12-17",
+      "count": 459
     },
     "UST7Y": {
       "label": "7-Year Treasury",
@@ -1109,8 +1109,8 @@
       "source": "U.S. Treasury / FRED",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "first": "1969-07-01",
-      "last": "2026-12-16",
-      "count": 14354
+      "last": "2026-12-17",
+      "count": 14355
     }
   },
   "indicators": [

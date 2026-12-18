@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-17T19:44:32Z",
-  "lastCheckedAt": "2026-12-17T19:44:32Z",
+  "updatedAt": "2026-12-18T02:17:54Z",
+  "lastCheckedAt": "2026-12-18T02:17:54Z",
   "historyYears": [
     2024,
     2025,
@@ -21,10 +21,10 @@
       ],
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-17T19:44:32Z",
-      "lastSuccessAt": "2026-12-17T19:44:32Z",
-      "latestObservationDate": "2026-12-16",
-      "observationCount": 739,
+      "lastCheckedAt": "2026-12-18T02:17:54Z",
+      "lastSuccessAt": "2026-12-18T02:17:54Z",
+      "latestObservationDate": "2026-12-17",
+      "observationCount": 740,
       "maturities": [
         {
           "key": "1M",
@@ -14180,6 +14180,25 @@
             "20Y": 5.33,
             "30Y": 5.3
           }
+        },
+        {
+          "date": "2026-12-17",
+          "yields": {
+            "1M": 4.31,
+            "6W": 4.34,
+            "2M": 4.44,
+            "3M": 4.4,
+            "4M": 4.52,
+            "6M": 4.6,
+            "1Y": 4.73,
+            "2Y": 4.81,
+            "3Y": 4.81,
+            "5Y": 4.82,
+            "7Y": 4.89,
+            "10Y": 4.99,
+            "20Y": 5.41,
+            "30Y": 5.38
+          }
         }
       ]
     },
@@ -14190,11 +14209,11 @@
       "endpoint": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json",
       "documentationUrl": "https://markets.newyorkfed.org/static/docs/markets-api.html",
       "sourcePageUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
-      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-02&endDate=2026-12-17",
+      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-03&endDate=2026-12-18",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-17T19:44:32Z",
-      "lastSuccessAt": "2026-12-17T19:44:32Z",
+      "lastCheckedAt": "2026-12-18T02:17:54Z",
+      "lastSuccessAt": "2026-12-18T02:17:54Z",
       "latestObservationDate": "2026-12-16",
       "observationCount": 742,
       "observations": [
@@ -23111,11 +23130,11 @@
       "endpoint": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json",
       "documentationUrl": "https://markets.newyorkfed.org/static/docs/markets-api.html",
       "sourcePageUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-11-02&endDate=2026-12-17",
+      "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-11-03&endDate=2026-12-18",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-17T19:44:32Z",
-      "lastSuccessAt": "2026-12-17T19:44:32Z",
+      "lastCheckedAt": "2026-12-18T02:17:54Z",
+      "lastSuccessAt": "2026-12-18T02:17:54Z",
       "latestObservationDate": "2026-12-16",
       "observationCount": 738,
       "observations": [
