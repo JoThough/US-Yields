@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T02:17:54Z",
-  "lastCheckedAt": "2026-12-18T02:17:54Z",
+  "updatedAt": "2026-12-18T19:44:46Z",
+  "lastCheckedAt": "2026-12-18T19:44:46Z",
   "historyYears": [
     2024,
     2025,
@@ -21,8 +21,8 @@
       ],
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-18T02:17:54Z",
-      "lastSuccessAt": "2026-12-18T02:17:54Z",
+      "lastCheckedAt": "2026-12-18T19:44:46Z",
+      "lastSuccessAt": "2026-12-18T19:44:46Z",
       "latestObservationDate": "2026-12-17",
       "observationCount": 740,
       "maturities": [
@@ -14212,10 +14212,10 @@
       "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-03&endDate=2026-12-18",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-18T02:17:54Z",
-      "lastSuccessAt": "2026-12-18T02:17:54Z",
-      "latestObservationDate": "2026-12-16",
-      "observationCount": 742,
+      "lastCheckedAt": "2026-12-18T19:44:46Z",
+      "lastSuccessAt": "2026-12-18T19:44:46Z",
+      "latestObservationDate": "2026-12-17",
+      "observationCount": 743,
       "observations": [
         {
           "date": "2024-01-02",
@@ -23120,6 +23120,18 @@
           "revisionIndicator": "",
           "targetRateFrom": 4.0,
           "targetRateTo": 4.25
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 4.14,
+          "percentile1": 4.11,
+          "percentile25": 4.13,
+          "percentile75": 4.15,
+          "percentile99": 4.2,
+          "volumeInBillions": 88.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 4.0,
+          "targetRateTo": 4.25
         }
       ]
     },
@@ -23133,10 +23145,10 @@
       "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-11-03&endDate=2026-12-18",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-18T02:17:54Z",
-      "lastSuccessAt": "2026-12-18T02:17:54Z",
-      "latestObservationDate": "2026-12-16",
-      "observationCount": 738,
+      "lastCheckedAt": "2026-12-18T19:44:46Z",
+      "lastSuccessAt": "2026-12-18T19:44:46Z",
+      "latestObservationDate": "2026-12-17",
+      "observationCount": 739,
       "observations": [
         {
           "date": "2024-01-02",
@@ -30516,6 +30528,16 @@
           "percentile75": 4.23,
           "percentile99": 4.25,
           "volumeInBillions": 3297.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 4.17,
+          "percentile1": 4.13,
+          "percentile25": 4.14,
+          "percentile75": 4.22,
+          "percentile99": 4.24,
+          "volumeInBillions": 3257.0,
           "revisionIndicator": ""
         }
       ]
