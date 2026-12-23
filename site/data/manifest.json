@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "updatedAt": "2026-12-23T03:19:12Z",
+  "updatedAt": "2026-12-23T20:40:07Z",
   "fredKeyConfigured": true,
   "sources": {
     "treasuryNominal": {
@@ -10,7 +10,7 @@
       "docsUrl": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-23T03:19:12Z",
+      "lastSuccessAt": "2026-12-23T20:40:07Z",
       "latestObservationDate": "2026-12-22"
     },
     "treasuryReal": {
@@ -20,7 +20,7 @@
       "docsUrl": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-23T03:19:12Z",
+      "lastSuccessAt": "2026-12-23T20:40:07Z",
       "latestObservationDate": "2026-12-22"
     },
     "fred": {
@@ -30,8 +30,8 @@
       "docsUrl": "https://fred.stlouisfed.org/docs/api/fred/",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-23T03:19:12Z",
-      "latestObservationDate": "2026-12-22",
+      "lastSuccessAt": "2026-12-23T20:40:07Z",
+      "latestObservationDate": "2026-12-23",
       "requests": 30
     },
     "fiscal": {
@@ -41,7 +41,7 @@
       "docsUrl": "https://fiscaldata.treasury.gov/api-documentation/",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-23T03:19:12Z",
+      "lastSuccessAt": "2026-12-23T20:40:07Z",
       "latestObservationDate": "2026-12-21"
     },
     "fedCalendar": {
@@ -51,7 +51,7 @@
       "docsUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "ok",
       "errorMessage": null,
-      "lastSuccessAt": "2026-12-23T03:19:12Z",
+      "lastSuccessAt": "2026-12-23T20:40:07Z",
       "latestObservationDate": "2027-11-17"
     }
   },
@@ -713,8 +713,8 @@
       "source": "FRED DFEDTARL",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFEDTARL",
       "first": "2008-12-16",
-      "last": "2026-12-22",
-      "count": 4701
+      "last": "2026-12-23",
+      "count": 4702
     },
     "FED_TARGET_UPPER": {
       "label": "Fed funds target range, upper",
@@ -725,8 +725,8 @@
       "source": "FRED DFEDTARU",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFEDTARU",
       "first": "2008-12-16",
-      "last": "2026-12-22",
-      "count": 4701
+      "last": "2026-12-23",
+      "count": 4702
     },
     "GDP": {
       "label": "Real GDP, annualized q/q % change — latest revision",
@@ -761,8 +761,8 @@
       "source": "FRED PCEPI",
       "sourceUrl": "https://fred.stlouisfed.org/series/PCEPI",
       "first": "1959-02-01",
-      "last": "2026-10-01",
-      "count": 813
+      "last": "2026-11-01",
+      "count": 814
     },
     "PCE_MOM_INITIAL": {
       "label": "PCE price index m/m % change — as first reported",
@@ -773,8 +773,8 @@
       "source": "ALFRED PCEPI (first release)",
       "sourceUrl": "https://alfred.stlouisfed.org/series?seid=PCEPI",
       "first": "2000-04-01",
-      "last": "2026-10-01",
-      "count": 319
+      "last": "2026-11-01",
+      "count": 320
     },
     "PCE_YOY": {
       "label": "PCE price index y/y % change — latest revision",
@@ -785,8 +785,8 @@
       "source": "FRED PCEPI",
       "sourceUrl": "https://fred.stlouisfed.org/series/PCEPI",
       "first": "1960-01-01",
-      "last": "2026-10-01",
-      "count": 802
+      "last": "2026-11-01",
+      "count": 803
     },
     "PCE_YOY_INITIAL": {
       "label": "PCE price index y/y % change — as first reported",
@@ -797,8 +797,8 @@
       "source": "ALFRED PCEPI (first release)",
       "sourceUrl": "https://alfred.stlouisfed.org/series?seid=PCEPI",
       "first": "2000-04-01",
-      "last": "2026-10-01",
-      "count": 319
+      "last": "2026-11-01",
+      "count": 320
     },
     "PPI_MOM": {
       "label": "PPI final demand m/m % change (seasonally adjusted) — latest revision",
@@ -857,8 +857,8 @@
       "source": "FRED RRPONTSYAWARD",
       "sourceUrl": "https://fred.stlouisfed.org/series/RRPONTSYAWARD",
       "first": "2013-09-23",
-      "last": "2026-12-22",
-      "count": 3228
+      "last": "2026-12-23",
+      "count": 3229
     },
     "TIPS10Y": {
       "label": "10Y TIPS real yield",
@@ -1145,13 +1145,13 @@
       "label": "PCE inflation, y/y",
       "about": "The Fed's preferred inflation gauge, compared with a year earlier",
       "frequency": "monthly",
-      "period": "2026-10-01",
-      "periodLabel": "Oct 2026",
-      "value": 3.845,
-      "previous": 3.669,
-      "previousPeriod": "2026-09-01",
-      "previousPeriodLabel": "Sep 2026",
-      "released": "2026-11-25"
+      "period": "2026-11-01",
+      "periodLabel": "Nov 2026",
+      "value": 3.75,
+      "previous": 3.899,
+      "previousPeriod": "2026-10-01",
+      "previousPeriodLabel": "Oct 2026",
+      "released": "2026-12-23"
     },
     {
       "id": "PPI_YOY",
@@ -1242,7 +1242,7 @@
   "fed": {
     "lower": 4.0,
     "upper": 4.25,
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "lastChange": {
       "effective": "2026-12-10",
       "fromLower": 3.75,
@@ -1255,7 +1255,7 @@
     },
     "effr": {
       "value": 4.14,
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     }
   },
   "fomc": {
