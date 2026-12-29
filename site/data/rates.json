@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29T00:10:54Z",
-  "lastCheckedAt": "2026-12-29T00:10:54Z",
+  "updatedAt": "2026-12-29T21:49:42Z",
+  "lastCheckedAt": "2026-12-29T21:49:42Z",
   "historyYears": [
     2024,
     2025,
@@ -21,10 +21,10 @@
       ],
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-29T00:10:54Z",
-      "lastSuccessAt": "2026-12-29T00:10:54Z",
-      "latestObservationDate": "2026-12-28",
-      "observationCount": 746,
+      "lastCheckedAt": "2026-12-29T21:49:42Z",
+      "lastSuccessAt": "2026-12-29T21:49:42Z",
+      "latestObservationDate": "2026-12-29",
+      "observationCount": 747,
       "maturities": [
         {
           "key": "1M",
@@ -14313,6 +14313,25 @@
             "20Y": 5.47,
             "30Y": 5.44
           }
+        },
+        {
+          "date": "2026-12-29",
+          "yields": {
+            "1M": 4.34,
+            "6W": 4.43,
+            "2M": 4.45,
+            "3M": 4.47,
+            "4M": 4.57,
+            "6M": 4.63,
+            "1Y": 4.75,
+            "2Y": 4.85,
+            "3Y": 4.86,
+            "5Y": 4.89,
+            "7Y": 4.97,
+            "10Y": 5.07,
+            "20Y": 5.49,
+            "30Y": 5.46
+          }
         }
       ]
     },
@@ -14326,10 +14345,10 @@
       "fetchedUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-14&endDate=2026-12-29",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-29T00:10:54Z",
-      "lastSuccessAt": "2026-12-29T00:10:54Z",
-      "latestObservationDate": "2026-12-24",
-      "observationCount": 748,
+      "lastCheckedAt": "2026-12-29T21:49:42Z",
+      "lastSuccessAt": "2026-12-29T21:49:42Z",
+      "latestObservationDate": "2026-12-28",
+      "observationCount": 749,
       "observations": [
         {
           "date": "2024-01-02",
@@ -23306,6 +23325,18 @@
           "revisionIndicator": "",
           "targetRateFrom": 4.0,
           "targetRateTo": 4.25
+        },
+        {
+          "date": "2026-12-28",
+          "rate": 4.14,
+          "percentile1": 4.11,
+          "percentile25": 4.13,
+          "percentile75": 4.15,
+          "percentile99": 4.2,
+          "volumeInBillions": 98.0,
+          "revisionIndicator": "",
+          "targetRateFrom": 4.0,
+          "targetRateTo": 4.25
         }
       ]
     },
@@ -23319,10 +23350,10 @@
       "fetchedUrl": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-11-14&endDate=2026-12-29",
       "status": "ok",
       "errorMessage": null,
-      "lastCheckedAt": "2026-12-29T00:10:54Z",
-      "lastSuccessAt": "2026-12-29T00:10:54Z",
-      "latestObservationDate": "2026-12-24",
-      "observationCount": 744,
+      "lastCheckedAt": "2026-12-29T21:49:42Z",
+      "lastSuccessAt": "2026-12-29T21:49:42Z",
+      "latestObservationDate": "2026-12-28",
+      "observationCount": 745,
       "observations": [
         {
           "date": "2024-01-02",
@@ -30762,6 +30793,16 @@
           "percentile75": 4.27,
           "percentile99": 4.3,
           "volumeInBillions": 3244.0,
+          "revisionIndicator": ""
+        },
+        {
+          "date": "2026-12-28",
+          "rate": 4.22,
+          "percentile1": 4.15,
+          "percentile25": 4.2,
+          "percentile75": 4.28,
+          "percentile99": 4.3,
+          "volumeInBillions": 3246.0,
           "revisionIndicator": ""
         }
       ]
